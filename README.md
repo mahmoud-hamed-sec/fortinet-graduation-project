@@ -80,13 +80,12 @@ fortinet-graduation-project/
 - Achieved high availability for critical infrastructure
 - Documented complete network architecture and configurations
 
-### LinkedIn Media (Videos & Screenshots)
-The project presentation video and configuration screenshots were shared on Mahmoud's LinkedIn profile. To access them:
+### LinkedIn Post (Video & Screenshots)
+The project presentation video and configuration screenshots are available on Mahmoud's LinkedIn post:
 
-1. Go to: https://www.linkedin.com/in/mahmoud-hamed22/recent-activity/all/
-2. Find the post: "Fortinet Cybersecurity Graduation Project | Enterprise Network Security"
-3. Download the video/screenshots from that post
-4. Upload them to this repo under screenshots/ or videos/
+**Direct post link:** https://www.linkedin.com/posts/mahmoud-hamed22_fortinet-fortigate-cybersecurity-ugcPost-7522293212355448832-v3wt/
+
+Download the video/screenshots from that post and upload them to this repo under `screenshots/` or `videos/`.
 
 ### LinkedIn Profile
 https://www.linkedin.com/in/mahmoud-hamed22
