@@ -2,10 +2,10 @@
 
 ## Multi-Site Enterprise Network Simulation using GNS3
 
-### 📋 Project Overview
-This project documents the design and implementation of a multi-site enterprise network environment simulating a real-world company with multiple branches and a central headquarters. The project was completed as part of the **Fortinet Cybersecurity Graduation Project** and demonstrates enterprise-grade network security architecture using FortiGate firewalls, GNS3 simulation, SD-WAN, VPN, and High Availability (HA) configurations.
+### Project Overview
+This project documents the design and implementation of a multi-site enterprise network environment simulating a real-world company with multiple branches and a central headquarters. The project was completed as part of the Fortinet Cybersecurity Graduation Project and demonstrates enterprise-grade network security architecture using FortiGate firewalls, GNS3 simulation, SD-WAN, VPN, and High Availability (HA) configurations.
 
-### 🎯 Project Objectives
+### Project Objectives
 - Design a multi-site enterprise network topology with GNS3
 - Implement FortiGate NGFW (Next-Generation Firewall) across multiple sites
 - Configure SD-WAN for optimized traffic routing between branches
@@ -13,7 +13,7 @@ This project documents the design and implementation of a multi-site enterprise 
 - Deploy High Availability (HA) for critical network services
 - Demonstrate enterprise security best practices
 
-### 🏗️ Network Architecture
+### Network Architecture
 
 Branch 1 ---- Branch 2 ---- Branch 3
   |            |            |
@@ -23,9 +23,10 @@ Branch 1 ---- Branch 2 ---- Branch 3
         FortiGate HA (Primary)
                |
            Core Switch
-        /              Servers        Users
+        /           \
+   Servers        Users
 
-### 🛠️ Technologies Used
+### Technologies Used
 
 | Component | Technology | Version/Purpose |
 |-----------|------------|-----------------|
@@ -37,7 +38,7 @@ Branch 1 ---- Branch 2 ---- Branch 3
 | Security | NGFW Policies | Application control, IPS, Web filtering |
 | Management | FortiManager | Centralized management |
 
-### 📁 Repository Structure
+### Repository Structure
 
 fortinet-graduation-project/
 ├── README.md                      # Project documentation
@@ -60,7 +61,7 @@ fortinet-graduation-project/
     ├── sdwan-status.png
     └── vpn-tunnel-status.png
 
-### 🚀 Key Features Implemented
+### Key Features Implemented
 
 - Multi-site network topology (HQ + 3 branches)
 - FortiGate NGFW deployment at each site
@@ -71,7 +72,7 @@ fortinet-graduation-project/
 - Centralized logging and monitoring
 - Network segmentation and VLANs
 
-### 📊 Project Outcomes
+### Project Outcomes
 
 - Successfully simulated a real-world enterprise network
 - Demonstrated NGFW capabilities for threat prevention
@@ -79,12 +80,21 @@ fortinet-graduation-project/
 - Achieved high availability for critical infrastructure
 - Documented complete network architecture and configurations
 
-### 📺 Video & Media
-The project presentation video and configuration screenshots are available on LinkedIn:
-- **LinkedIn Post:** [View on Mahmoud's LinkedIn](https://www.linkedin.com/in/mahmoud-hamed22/recent-activity/all/)
-- **LinkedIn Profile:** [mahmoud-hamed22](https://www.linkedin.com/in/mahmoud-hamed22)
+### LinkedIn Media (Videos & Screenshots)
+The project presentation video and configuration screenshots were shared on Mahmoud's LinkedIn profile. To access them:
 
-### 📜 License
+1. Go to: https://www.linkedin.com/in/mahmoud-hamed22/recent-activity/all/
+2. Find the post: "Fortinet Cybersecurity Graduation Project | Enterprise Network Security"
+3. Download the video/screenshots from that post
+4. Upload them to this repo under screenshots/ or videos/
+
+### LinkedIn Profile
+https://www.linkedin.com/in/mahmoud-hamed22
+
+### CyberDefenders Profile
+https://cyberdefenders.org/p/Mahmoud_Hamed
+
+### License
 This project is documented for educational and portfolio purposes.
 
 ---
