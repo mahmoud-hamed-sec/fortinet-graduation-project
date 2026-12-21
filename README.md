@@ -101,3 +101,8 @@ This project is documented for educational and portfolio purposes.
 **Author:** Mahmoud Hamed  
 **LinkedIn:** [mahmoud-hamed22](https://www.linkedin.com/in/mahmoud-hamed22)  
 **University:** Menoufia University - BSc Computers & Information (2027)
+
+## Demo video
+
+- [Fortinet Cybersecurity Graduation Project | Enterprise Network Security](https://www.linkedin.com/feed/update/urn:li:activity:7522293271641964545/)
+
