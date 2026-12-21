@@ -106,3 +106,10 @@ This project is documented for educational and portfolio purposes.
 
 - [Fortinet Cybersecurity Graduation Project | Enterprise Network Security](https://www.linkedin.com/feed/update/urn:li:activity:7522293271641964545/)
 
+
+## Certificate
+
+- [Fortinet NSE4 certificate document on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7536088934926307328/)
+- [Credly badge](https://www.credly.com/earner/earned/badge/793aeed7-1d30-48cc-b1d2-5ccfa25cf885)
+
+
